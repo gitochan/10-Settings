@@ -1,0 +1,69 @@
+{
+    "editor.fontFamily": "MS gothic",
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.unicodeHighlight.nonBasicASCII": false,
+    "chat.editor.lineHeight": 1,
+    "editor.lineHeight": 1,
+    "editor.minimap.autohide": "mouseover",
+    "editor.minimap.enabled": false,
+    "accessibility.verbosity.inlineCompletions": false,
+    "editor.tabCompletion": "on",
+    "workbench.editor.enablePreview": false,
+    "http.proxy": "",
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "editor.acceptSuggestionOnCommitCharacter": false,
+    "workbench.colorTheme": "Visual Studio 2017 Dark - C++",
+    "editor.wordWrap": "on",
+    "editor.acceptSuggestionOnEnter": "off",
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+        "Git Bash": {
+            "source": "Git Bash",
+            "icon": "terminal-git-bash"
+        },
+        "Ubuntu-26.04 (WSL)": {
+            "path": "C:\\WINDOWS\\System32\\wsl.exe",
+            "args": [
+                "-d",
+                "Ubuntu-26.04"
+            ]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "Ubuntu-26.04 (WSL)",
+    "explorer.confirmDragAndDrop": false,
+    "markdown.preview.fontFamily": "MS Gothic",
+    "security.workspace.trust.enabled": false,
+    "markdown.copyFiles.destination": {
+        "*": "${documentBaseName}/${isoTime/^(\\d+)-(\\d+)-(\\d+)T(\\d+):(\\d+):(\\d+).+/$1$2$3-$4$5$6Z/}.${fileExtName}"
+    },
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[markdown]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "editor.pasteAs.preferences": [
+        "markdown.link"
+    ],
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "pasteImage.path": "${currentFileDir}/${currentFileNameWithoutExt}",
+    "pasteImage.basePath": "${currentFileDir}",
+    "pasteImage.insertPattern": "<img src='${imageFilePath}' width='500'>"
+}

@@ -1,0 +1,94 @@
+
+
+export PATH=/bin:/usr/bin:/usr/local/bin:/sbin:/usr/sbin:/usr/local/sbin:~/bin
+
+
+# history にコマンド実行時刻を記録する
+HISTTIMEFORMAT='%Y-%m-%dT%T%z '
+
+# bash二段プロンプト
+# bash prompt (Git Bash style colors)
+export PS1='\[\033[1;32m\]\u\[\033[0m\]@\[\033[1;35m\]\h\[\033[0m\]:\[\033[1;36m\]\w\[\033[0m\]\n\[\033[1;32m\]\$\[\033[0m\] '
+
+
+#export http_proxy=""
+#export https_proxy=""
+#export HTTP_PROXY=""
+#export HTTPS_PROXY=""
+
+
+export EDITOR="emacs -nw"
+
+git config --global core.editor vi
+
+
+
+#---------------------------------------------------
+# aliases
+#---------------------------------------------------
+
+alias ls='/bin/ls -F'
+alias   cp='cp -i'
+alias   mv='mv -i'
+
+# commands for interactive shells
+alias   pushd='pushd $1;setprompt'
+alias   popd='popd;setprompt'
+alias   popd='popd;setprompt'
+alias   remove='/usr/bin/rm $1'
+alias   manu='man $1 | less '
+alias   english='unsetenv LANG'
+
+
+# histories
+alias   h='history 20'
+alias   hg='history | grep $1'
+
+# about screen
+alias   ^L=xrefresh
+
+
+
+# about directories
+alias   la='ls -a'
+alias   l='ls -l'
+alias   ll='ls -la'
+alias   ls='ls -F'
+
+alias   l='ls -l'
+alias   remove='/bin/rm'
+alias   wcc='wc *.c *.cc'
+alias   wch='wc *.h *.hh'
+alias   wcch='wc *.c *.cc *.h *.hh'
+alias   pu='pushd .'
+alias   po='popd'
+alias   g='grep -nr'
+alias   childa='remove *~ .*~'
+
+alias	n='emacs -nw'
+
+alias   d='/usr/bin/diff -rbu'
+
+function cd(){ command cd $1 && ls ;}
+
+f () {
+  /usr/bin/find . -name $1 -print
+}
+
+lll () {
+  ll | less $1
+}
+
+wcr () {
+  wc -l $(find . -name "*.*")
+}
+
+
+
+
+
+
+
+
+
+# eof
