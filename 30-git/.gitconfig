@@ -1,5 +1,5 @@
 [user]
     name = Atsushi Ito
-    email = itochan.0412.atsuji@gmail.com
+
 [core]
 	editor = emacs -nw
